@@ -102,6 +102,7 @@ def baslat():
         print("3. Yaş hesaplayıcı")
         print("4. VKİ formülü (eğitsel)")
         print("5. İşlem geçmişi")
+        print("6. İşlem grafiği (matplotlib)")
         print("0. Çıkış")
         secim = input("Seçiminiz: ").strip()
 
@@ -115,6 +116,9 @@ def baslat():
             vki_menusu(veri)
         elif secim == "5":
             gecmisi_goster(veri)
+        elif secim == "6":
+            from grafik import islem_grafigi
+            islem_grafigi(veri.get("islemler", []))
         elif secim == "0":
             print("Kod-Asistan kapatıldı.")
             break
